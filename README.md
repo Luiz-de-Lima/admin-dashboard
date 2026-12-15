@@ -1,59 +1,31 @@
 # Admin Dashboard
 
-Dashboard administrativo desenvolvido com React, TypeScript e Vite como projeto de portfólio.
+[Experimentar o painel](https://admin-dashboard-sigma-one-21.vercel.app/)
 
-## 🖥️ Demo
+Painel de gestão de usuários desenvolvido com React 19, TypeScript, Vite, React Router e Tailwind CSS 4.
 
-> Link do deploy aqui após publicar na Vercel
+## Como explorar
 
-## ✨ Funcionalidades
+1. Entre com `fernanda.lima@email.com` e uma senha fictícia não vazia.
+2. Confira os indicadores e abra a lista de usuários.
+3. Combine a busca por nome com os filtros de perfil e status. Navegue pelas páginas da tabela.
+4. Experimente cadastrar um usuário e excluir um registro com confirmação.
 
-- Autenticação com persistência de sessão via localStorage
-- Rotas protegidas — páginas privadas só acessíveis após login
-- Listagem de usuários com busca, filtros por role e status
-- Paginação da tabela de usuários
-- Criação de usuários com validação de formulário
-- Exclusão de usuários com modal de confirmação
-- Cards de métricas na página inicial
-- Logout com limpeza de sessão
+O login é simulado. A sessão fica no `localStorage` e os usuários são mantidos em memória. Recarregar a página restaura os dados de exemplo. Use apenas dados fictícios.
 
-## 🛠️ Tecnologias
-
-- React 18
-- TypeScript
-- Vite
-- React Router DOM
-- Tailwind CSS v4
-
-## 🚀 Como rodar localmente
+## Desenvolvimento local
 
 ```bash
-# Clone o repositório
 git clone https://github.com/Luiz-de-Lima/admin-dashboard.git
-
-# Entre na pasta
 cd admin-dashboard
-
-# Instale as dependências
-npm install
-
-# Rode o projeto
+npm ci
 npm run dev
 ```
 
-## 🔑 Credenciais de acesso
+Execute `npm run lint` para verificar o código e `npm run build` para validar os tipos e gerar a versão de produção.
 
-Use qualquer email cadastrado no sistema e uma senha não vazia.
+## Organização
 
-Exemplo:
-- Email: `fernanda.lima@email.com`
-- Senha: `123456`
-
-## 👨‍💻 Autor
-
-Luiz de Lima  
-[GitHub](https://github.com/Luiz-de-Lima)
-
-## 🖥️ Demo
-
-https://admin-dashboard-sigma-one-21.vercel.app/
+- [Serviços](src/services/useServices.ts) reúne os dados de exemplo e as operações de consulta, filtragem e exclusão.
+- [Páginas](src/pages) e [componentes](src/components) separam as telas dos elementos reutilizáveis.
+- [Rotas](src/routes) organiza a navegação do painel.
